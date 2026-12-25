@@ -4,7 +4,6 @@ Financial Network Intelligence Atlas. Synthetic educational compliance analysis,
 ## Windows setup
 Open this folder in VS Code, then run:
 ```powershell
-cd backend
 py -3.10 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
