@@ -1,4 +1,9 @@
 # AML NEXUS — Day 40
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
 Financial Network Intelligence Atlas. Synthetic educational compliance analysis, not a production monitoring or reporting system.
 
 ## Windows setup
